@@ -169,17 +169,14 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <head>
         {/* Google Site Verification */}
-        <meta
-          name="google-site-verification"
-          content="CA9BVgtbmc5XLFK-6RSETaU8wUWIVuBf_uJDzM2kpn0"
-        />
+       <meta name="google-site-verification" content="hJmyuo-ddfP_oQOCG-UpG2N6V_5tok4id897pWvlnBo" />
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased relative min-h-screen`}
       >
         {/* Google Analytics */}
         <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-4T223Y341W"
+          src="https://www.googletagmanager.com/gtag/js?id=G-DXSWJNFDV0"
           strategy="afterInteractive"
         />
         <Script id="google-analytics" strategy="afterInteractive">
@@ -187,7 +184,7 @@ export default function RootLayout({ children }) {
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'G-4T223Y341W');
+            gtag('config', 'G-DXSWJNFDV0');
           `}
         </Script>
 
